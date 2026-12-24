@@ -25,8 +25,8 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java-FFB8E6?style=for-the-badge)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-96BCE0?style=for-the-badge)
+![C](https://img.shields.io/badge/C-96BCE0?style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-D30085?style=for-the-badge)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge)
 ![Assembly](https://img.shields.io/badge/Assembly_MIPS-6B3299?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-87CBDA?style=for-the-badge)
