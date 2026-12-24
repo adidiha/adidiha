@@ -1,15 +1,15 @@
 # Hi, I'm Adi
 
-👩‍💻 3rd-year Software Engineering student at Afeka Collage of Engineering, Tel Aviv<br>
-🔒 Staring my specialization in Information and Cyber Security<br>
-🎓 Da Vinci Program alumna at the Hebrew University of Jerusalem<br>
-🔐 Passionate about Cybersecurity, Information Security, and Computer Networks<br>
-💻 Interested in software development, security, and exploring how systems communicate and stay secure<br>
+* 3rd-year Software Engineering student at Afeka Collage of Engineering, Tel Aviv<br>
+* Staring my specialization in Information and Cyber Security<br>
+* Da Vinci Program alumna at the Hebrew University of Jerusalem<br>
+* Passionate about Cybersecurity, Information Security, and Computer Networks<br>
+* Interested in software development, security, and exploring how systems communicate and stay secure<br>
 
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
@@ -20,7 +20,7 @@
 
 ---
 
-### 💻 Tech Stack
+### Tech Stack
 
 #### Languages
 
