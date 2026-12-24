@@ -24,9 +24,13 @@
 #### Languages
 
 <!-- Replace these examples with the programming languages you know. -->
-![Language 1](https://img.shields.io/badge/LANGUAGE_1-COLOR_1?style=for-the-badge)
-![Language 2](https://img.shields.io/badge/LANGUAGE_2-COLOR_2?style=for-the-badge)
-![Language 3](https://img.shields.io/badge/LANGUAGE_3-COLOR_3?style=for-the-badge)
+![Python](https://img.shields.io/badge/LANGUAGE_1-COLOR_1?style=for-the-badge)
+![Java](https://img.shields.io/badge/LANGUAGE_2-COLOR_2?style=for-the-badge)
+![C](https://img.shields.io/badge/LANGUAGE_3-COLOR_3?style=for-the-badge)
+![C++](https://img.shields.io/badge/LANGUAGE_3-COLOR_3?style=for-the-badge)
+![R](https://img.shields.io/badge/LANGUAGE_3-COLOR_3?style=for-the-badge)
+![Assembly](https://img.shields.io/badge/LANGUAGE_3-COLOR_3?style=for-the-badge)
+![postgresql](https://img.shields.io/badge/LANGUAGE_3-COLOR_3?style=for-the-badge)
 
 #### Tools & Technologies
 
