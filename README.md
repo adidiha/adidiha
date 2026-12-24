@@ -24,16 +24,16 @@
 #### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-FFB8E6?style=for-the-badge)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-96BCE0?style=for-the-badge)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge)
-![Assembly](https://img.shields.io/badge/Assembly_MIPS-6E4C13?style=for-the-badge)
+![Assembly](https://img.shields.io/badge/Assembly_MIPS-6B3299?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-87CBDA?style=for-the-badge)
 
 #### Tools & Technologies
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-EAD1F9?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)
 ![Postgresql](https://img.shields.io/badge/Postgresql-85D4E5?style=for-the-badge)
