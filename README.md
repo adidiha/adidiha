@@ -13,7 +13,7 @@
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **OOP Final Project** | Object-oriented design and implementation with an empasis on clean architecture and design patterns. | `Java` `OOP` | [View Repo](https://github.com/IdanIZ31/Adi_Idan_tihon.git) |
+| **OOP Final Project** | Object-oriented design and implementation with an empasis on clean architecture and design patterns. | `Java` `OOP` | [View Repo](https://github.com/adidiha/Thicon---OOP.git) |
 | **BusyBee** | A collaborative task-management web application supporting task creation, optional due dates/times, user assignments, completion tracking, and indented comments with optional images and attachments | `Java` `Spring` `Spring Security` `Gradle` | [View Repo](https://github.com/adidiha/busybee) |
 | **Dockerized Joomla Dployment & Backup Automation** | Containerized Joomla and MySQL deployment with Docker Compose, plush Bash scripts for environment setup, database backup and restore, and cleanup | `Docker` `Docker Compose` `Bash` `MySQL`| [View Repo](https://github.com/adidiha/Final_Project.git) |
 | **Secure Chat** | A multi-threaded client-server chat application with a Tkinter GUI supporting user registration, login, password updates, user list refresh, and multi-recipient messaging over TCP sockets. Implements a hybrid RSA-3072 (PKCS1-OAEP) / AES-EAX session handshake and per-message Fernet encryption. | `Python` `Sockets` `RSA` `AES` `Fernet` `Tkinter` | [View Repo](https://github.com/adidiha/Secure-chat.git) |
