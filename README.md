@@ -14,7 +14,7 @@
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
 | **[Project Name 1]** | [Brief description of the project, its purpose, and main features.] | `Language` `Technology` | [View Repo](https://github.com/IdanIZ31/Adi_Idan_tihon.git) |
-| **BusyBee** | | **BusyBee** | A collaborative task-management web application supporting task creation, optional due dates/times, user assignments, completion tracking, and indented comments with optional images and attachments. | `Java` `Spring` `Spring Security` `Gradle` | [View Repo](https://github.com/adidiha/busybee) |
+| **BusyBee** | A collaborative task-management web application supporting task creation, optional due dates/times, user assignments, completion tracking, and indented comments with optional images and attachments | `Java` `Spring` `Spring Security` `Gradle` | [View Repo](https://github.com/adidiha/busybee) |
 | **Dockerized Joomla Dployment & Backup Automation** | Containerized Joomla and MySQL deployment with Docker Compose, plush Bash scripts for environment setup, database backup and restore, and cleanup | `Docker` `Docker Compose` `Bash` `MySQL`| [View Repo](https://github.com/adidiha/Final_Project.git) |
 
 ---
