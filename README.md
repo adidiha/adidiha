@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Adi!
+# Hi, I'm Adi
 
 👩‍💻 3rd-year Software Engineering student at Afeka Collage of Engineering, Tel Aviv<br>
 🔒 Staring my specialization in Information and Cyber Security<br>
